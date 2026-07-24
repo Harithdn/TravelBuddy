@@ -1,0 +1,25 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Send email to user",
+      "activityId": "SendMail_1",
+      "resource": "Connection",
+      "key": "41d7a871-bea5-439d-8d85-1a38e45774c3",
+      "id": "Connection41d7a871-bea5-439d-8d85-1a38e45774c341d7a871-bea5-439d-8d85-1a38e45774c3False",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "41d7a871-bea5-439d-8d85-1a38e45774c3",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "UseConnectionService": "True",
+        "Connector": "uipath-mail-mail"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NTSB0A_vPUalteT766-Rbg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="makemytrip.com/flights" CVScreenId="e6c0abb4-4e45-4794-bff9-8c7449117447" CvTextArea="1007, 1217, 36, 28" CvTextArgument="datee" CvType="Text" DesignTimeRectangle="1010, 1214, 32, 34" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;p' idx='57' isleaf='1' parentid='top-banner' tag='P' aaname='datee' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' innertext='datee' matching:innertext='fuzzy' fuzzylevel:innertext='0.0' parentclass='dateInnerCell' matching:parentclass='fuzzy' fuzzylevel:parentclass='0.0' visibleinnertext='datee' matching:visibleinnertext='fuzzy' fuzzylevel:visibleinnertext='0.0' /&gt;" Guid="1187ca72-416d-455c-8d3f-51e98bb20974" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Flight Booking, Cheap Flights , Air Ticket Booking at Lowest Airfare | MakeMyTrip' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e6c0abb4-4e45-4794-bff9-8c7449117447" CvTextArea="1107, 673, 260, 34" CvTextArgument="month" CvType="Text" DesignTimeRectangle="881, 669, 714, 44" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='month' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' parentid='top-banner' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' tag='DIV' type='' class='' matching:class='fuzzy' fuzzylevel:class='0.0' innertext='month' matching:innertext='fuzzy' fuzzylevel:innertext='0.0' visibleinnertext='month' matching:visibleinnertext='fuzzy' fuzzylevel:visibleinnertext='0.0' check:innerText='December 2025' /&gt;" Guid="7e775d82-afee-405a-b793-ece8312dc6a5" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f3a1509fe3a0f6d07d616a8afd6f24cb.png" xmlns="">0saX0hy2J_ESlfjVEeYRksg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

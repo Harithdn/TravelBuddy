@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Flights sorted by Lowes…",
+  "Type": "Element",
+  "Id": "A9U6cRKGmkmrNfVe7dXW3w",
+  "Reference": "AYn9lulll0aRagJvqnSB0Q/A9U6cRKGmkmrNfVe7dXW3w",
+  "ParentRef": "AYn9lulll0aRagJvqnSB0Q/U5g3ee7QVUy6B8dVVaD4qg",
+  "Created": "2025-12-19T10:20:47.4945479Z",
+  "Updated": "2025-12-19T10:20:47.4945479Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
